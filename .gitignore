@@ -1,0 +1,36 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+*.zip
+~$*
+
+# Ignore personal input and generated results
+input/*
+output/*
+
+# Allow approved synthetic demonstration files
+!input/badania_01.pdf
+!input/badania_02.pdf
+!input/badania_03.pdf
+!input/badania_04.pdf
+!output/wyniki.xlsx
