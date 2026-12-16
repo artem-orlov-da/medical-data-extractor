@@ -275,7 +275,27 @@ Mój zakres odpowiedzialności obejmował:
 
 AI wspierała tworzenie i modyfikowanie kodu źródłowego.
 
-## 17. Autor
+## 17. Demonstracja wideo
+
+Demonstracja procesu przetwarzania dokumentów
+z wykorzystaniem ProjectViewer i Medical Data Extractor.
+
+### Wyniki demonstracji
+
+- przetworzenie 4 syntetycznych dokumentów medycznych PDF,
+- wyodrębnienie 25 rekordów,
+- 22 rekordy ze statusem OK,
+- 3 rekordy ze statusem REVIEW, wymagające ręcznej weryfikacji,
+- wygenerowanie uporządkowanego pliku Excel,
+- zachowanie informacji o plikach źródłowych.
+
+[▶ Zobacz demonstrację wideo](https://drive.google.com/file/d/1Y46jP-OhAit5jt2ahH9pVVMHhucb-VSI/view?usp=sharing)
+
+Wszystkie dane medyczne wykorzystane w demonstracji
+są syntetyczne. Nie przetwarzano ani nie udostępniano
+rzeczywistych danych pacjentów.
+
+## 18. Autor
 
 **Artem Orlov**
 
